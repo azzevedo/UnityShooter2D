@@ -1,0 +1,820 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7273995669271750988
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cb17f102878e6f4db5d24a8ff3c5146, type: 3}
+  m_Name: OnStart
+  m_EditorClassIdentifier: 
+  isCopy: 0
+  graphPath: 
+  nodeListIndex: 0
+  node: {fileID: -7273995669271750988}
+  runParallel: 0
+  rootGraph: {fileID: 11400000}
+  graphOwner: {fileID: 11400000}
+  startNode: {fileID: 0}
+  nodeState: 0
+  inputNodes: []
+  outputNodes:
+  - id: 
+    guid: 
+    subGraphExitguid: 
+    outputNode: {fileID: 0}
+    endlessLoop: 0
+  nodeData:
+    title: On Start
+    typeName: OnStart
+    iconTex: {fileID: 0}
+    nameSpace: FlowReactor.Nodes
+    category: FlowReactor/Events
+    description: On Start
+    icon: startIcon
+    color: 
+    nodeOutputs:
+    - 
+    hideOutput: 0
+    hideInput: 1
+    size: {x: 150, y: 60}
+    showDefaultInspector: 0
+    hideCustomInspector: 0
+    hideFRVariablesInInspector: 1
+    searchKeywords: []
+    nodeType: 1
+  guid: eafc1976-ce09-44e5-9548-7dc33e734e96
+  bypass: 0
+  bypassOutput: 0
+  nodeRect:
+    serializedVersion: 2
+    x: 109.94287
+    y: 103.77142
+    width: 150
+    height: 60
+  title: On Start
+  breakpoint: 0
+  color: {r: 0.47058824, g: 0.7647059, b: 1, a: 1}
+  groupColor: {r: 0, g: 0, b: 0, a: 0}
+  guiDisabled: 0
+  showDefaultInspector: 0
+  hideCustomInspector: 0
+  hideVariablesInspector: 1
+  editorSkin: {fileID: 11400000, guid: b135397cfc44afc49983c20f6ef3cd30, type: 2}
+  icon: {fileID: 2800000, guid: 31ea14c66e7d1494bb586b47e238771e, type: 3}
+  isMouseOver: 0
+  isOverOutput: 0
+  canDrag: 0
+  hasBeenAligned: 0
+  hasError: 0
+  showNodeVariables: 0
+  originalNodeWidth: 150
+  originalNodeHeight: 60
+  nodeVariablesFieldHeight: 0
+  highlightActive: 0
+  hiddenNodeFields: 0
+  highlightStartTime: 0
+  highlightGraphStartTime: 0
+  lastZoomCoordsOrigin: {x: 110.74286, y: 117.51431}
+  highlightTime: 0.5
+--- !u!114 &-5640540760346881780
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81879000e9a0c3347b0b7e70c66532e3, type: 3}
+  m_Name: OnMouseDown
+  m_EditorClassIdentifier: 
+  isCopy: 0
+  graphPath: 
+  nodeListIndex: 1
+  node: {fileID: -5640540760346881780}
+  runParallel: 0
+  rootGraph: {fileID: 11400000}
+  graphOwner: {fileID: 11400000}
+  startNode: {fileID: 0}
+  nodeState: 0
+  inputNodes: []
+  outputNodes:
+  - id: 
+    guid: 4c33490d-7c3a-48f4-8cd5-ef723f8c6681
+    subGraphExitguid: 
+    outputNode: {fileID: 7388338576310258050}
+    endlessLoop: 0
+  nodeData:
+    title: On Mouse Down
+    typeName: OnMouseDown
+    iconTex: {fileID: 2800000, guid: fec7f0cbaabc9d240b56239ba48c3b31, type: 3}
+    nameSpace: FlowReactor.Nodes.Unity
+    category: Unity/Physics/Events
+    description: OnMouseDown is called when the user has pressed the mouse button
+      while over the Collider.
+    icon: eventIcon
+    color: 
+    nodeOutputs:
+    - 
+    hideOutput: 0
+    hideInput: 1
+    size: {x: 150, y: 60}
+    showDefaultInspector: 0
+    hideCustomInspector: 0
+    hideFRVariablesInInspector: 0
+    searchKeywords: []
+    nodeType: 1
+  guid: e3bcf876-e3f2-46c4-a50c-4dc75399bd63
+  bypass: 0
+  bypassOutput: 0
+  nodeRect:
+    serializedVersion: 2
+    x: 105.14285
+    y: 213.37143
+    width: 150
+    height: 101
+  title: On Mouse Down
+  breakpoint: 0
+  color: {r: 0.47058824, g: 0.7647059, b: 1, a: 1}
+  groupColor: {r: 0, g: 0, b: 0, a: 0}
+  guiDisabled: 0
+  showDefaultInspector: 0
+  hideCustomInspector: 0
+  hideVariablesInspector: 0
+  editorSkin: {fileID: 11400000, guid: b135397cfc44afc49983c20f6ef3cd30, type: 2}
+  icon: {fileID: 2800000, guid: fec7f0cbaabc9d240b56239ba48c3b31, type: 3}
+  isMouseOver: 1
+  isOverOutput: 0
+  canDrag: 1
+  hasBeenAligned: 0
+  hasError: 0
+  showNodeVariables: 1
+  originalNodeWidth: 150
+  originalNodeHeight: 60
+  nodeVariablesFieldHeight: 41
+  highlightActive: 0
+  hiddenNodeFields: 0
+  highlightStartTime: 0
+  highlightGraphStartTime: 0
+  lastZoomCoordsOrigin: {x: 110.74286, y: 117.51431}
+  highlightTime: 0.5
+  collider:
+    type: 3
+    guidSerialized:
+      guid: d8e33f4d-d52f-4bad-bf4d-a88b34e9abd0
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: collider
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 69
+      y: 12
+      width: 4
+      height: 17
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: {fileID: 0}
+--- !u!114 &-4532524805042580076
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbe6b38785224734199b248d98099ca4, type: 3}
+  m_Name: Translate
+  m_EditorClassIdentifier: 
+  isCopy: 0
+  graphPath: 
+  nodeListIndex: 2
+  node: {fileID: -4532524805042580076}
+  runParallel: 0
+  rootGraph: {fileID: 11400000}
+  graphOwner: {fileID: 11400000}
+  startNode: {fileID: 0}
+  nodeState: 0
+  inputNodes: []
+  outputNodes:
+  - id: 
+    guid: 
+    subGraphExitguid: 
+    outputNode: {fileID: 0}
+    endlessLoop: 0
+  nodeData:
+    title: Translate
+    typeName: Translate
+    iconTex: {fileID: 2800000, guid: 9c85fa968d8456f47904c44b5c8e10c6, type: 3}
+    nameSpace: FlowReactor.Nodes.Unity
+    category: Unity/Transform
+    description: Translate object by speed
+    icon: moveIcon
+    color: 
+    nodeOutputs:
+    - 
+    hideOutput: 0
+    hideInput: 0
+    size: {x: 150, y: 60}
+    showDefaultInspector: 0
+    hideCustomInspector: 0
+    hideFRVariablesInInspector: 1
+    searchKeywords: []
+    nodeType: 0
+  guid: e1cb5a27-d85f-4e42-90b8-0a16f9c3340d
+  bypass: 0
+  bypassOutput: 0
+  nodeRect:
+    serializedVersion: 2
+    x: 334.4
+    y: 208.79999
+    width: 334
+    height: 119
+  title: Translate
+  breakpoint: 0
+  color: {r: 0.49019608, g: 0.74509805, b: 0.627451, a: 1}
+  groupColor: {r: 0, g: 0, b: 0, a: 0}
+  guiDisabled: 0
+  showDefaultInspector: 0
+  hideCustomInspector: 0
+  hideVariablesInspector: 1
+  editorSkin: {fileID: 11400000, guid: b135397cfc44afc49983c20f6ef3cd30, type: 2}
+  icon: {fileID: 2800000, guid: 9c85fa968d8456f47904c44b5c8e10c6, type: 3}
+  isMouseOver: 0
+  isOverOutput: 0
+  canDrag: 0
+  hasBeenAligned: 0
+  hasError: 0
+  showNodeVariables: 1
+  originalNodeWidth: 150
+  originalNodeHeight: 60
+  nodeVariablesFieldHeight: 59
+  highlightActive: 0
+  hiddenNodeFields: 5
+  highlightStartTime: 0
+  highlightGraphStartTime: 0
+  lastZoomCoordsOrigin: {x: 110.74286, y: 117.51431}
+  highlightTime: 0.5
+  gameObject:
+    type: 3
+    guidSerialized:
+      guid: 23226118-106d-4d59-a1f6-01e55f1892af
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: gameObject
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 97
+      y: 12
+      width: 4
+      height: 17
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: {fileID: 0}
+  movementVector:
+    type: 0
+    guidSerialized:
+      guid: 0433b369-42d1-4989-8353-0596ac288e15
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: {x: 0, y: 0, z: 0}
+  singleAxis:
+    type: 0
+    guidSerialized:
+      guid: 3843e8c2-f804-41f7-b05f-a5c03fe432f4
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: 0
+  xAxis:
+    type: 0
+    guidSerialized:
+      guid: 51828e2c-3495-48e9-bb48-e37e9cf682dc
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: 0
+  yAxis:
+    type: 0
+    guidSerialized:
+      guid: 34482bd2-7a23-445d-9716-7e7812568f6f
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: 0
+  zAxis:
+    type: 0
+    guidSerialized:
+      guid: bc2a2f1e-3ff5-47cc-a648-4926346076ae
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: 0
+  speed:
+    type: 0
+    guidSerialized:
+      guid: 3ca64725-1a7c-42f0-aa42-88b2b56e0ebb
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: speed
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 97
+      y: 32
+      width: 4
+      height: 17
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: 3
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eb3a9483b762924a80685f081d09d58, type: 3}
+  m_Name: Player
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: blackboards
+      Entry: 7
+      Data: 0|System.Collections.Generic.Dictionary`2[[System.Guid, mscorlib],[FlowReactor.Graph+Blackboards,
+        Assembly-CSharp]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 1|System.Collections.Generic.GenericEqualityComparer`1[[System.Guid,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: eventboards
+      Entry: 7
+      Data: 2|System.Collections.Generic.Dictionary`2[[System.Guid, mscorlib],[FlowReactor.Graph+Eventboards,
+        Assembly-CSharp]], mscorlib
+    - Name: comparer
+      Entry: 9
+      Data: 1
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: exposedNodeVariables
+      Entry: 7
+      Data: 3|System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[FlowReactor.Graph+ExposedVariables,
+        Assembly-CSharp]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 4|System.Collections.Generic.GenericEqualityComparer`1[[System.String,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: selectedNodes
+      Entry: 7
+      Data: 5|System.Collections.Generic.Dictionary`2[[System.Int32, mscorlib],[FlowReactor.Nodes.Node,
+        Assembly-CSharp]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 6|System.Collections.Generic.GenericEqualityComparer`1[[System.Int32,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  version: version 2.0.4
+  guid: de5d88ec-3adb-4477-ad0a-54991987373d
+  isActive: 1
+  isRoot: 1
+  isCopy: 0
+  rootGraph: {fileID: 11400000}
+  subGraphNode: {fileID: 0}
+  subGraphNodeInstance: {fileID: 0}
+  nodes:
+  - {fileID: -7273995669271750988}
+  - {fileID: -5640540760346881780}
+  - {fileID: -4532524805042580076}
+  - {fileID: 7388338576310258050}
+  tmpNodes: []
+  subGraphs: []
+  inspectors: []
+  requiredComponents: []
+  zoomCoordsOrigin: {x: 110.74286, y: 117.51431}
+  zoomFactor: 1
+  inspectorWidth: 200
+  tmpInspectorWidth: 0
+  showInspector: 0
+  isMouseOverNode: 0
+  mouseDownOnInspector: 0
+  selectedNode: {fileID: 0}
+  lastSelectedNode: {fileID: 0}
+  currentNode: {fileID: 0}
+  selectedNodeIndex: 1
+  lastSelectedNodeIndex: -1
+  drawModeOn: 0
+  selectionBoxDragging: 0
+  isNodeDragging: 0
+  highlightHandleIndex: 0
+  minimapSize: {x: 170, y: 100}
+  showMinimap: 0
+  dragMinimap: 0
+  resizeMinimap: 0
+  minimapMinSize: {x: 170, y: 100}
+  foldout: 0
+  graphEditor: {fileID: 0}
+  globalMouseEvents: 4
+  globalMouseButton: -1
+  globalMousePosition: {x: 357.6, y: 470.40002}
+  nodeSelectionPanelOpen: 0
+  dragNodeFromNodeMenu: 0
+  lastSelectedOutput: 0
+  nodeConnectPoint: {x: 280.14285, y: 213.37143}
+  mouseClickInGroupNode: 0
+  currentGroupNodeDragging: {fileID: 0}
+  parentLevels:
+  - name: Player
+    graph: {fileID: 11400000}
+  currentGraph: {fileID: 11400000}
+--- !u!114 &7388338576310258050
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa9c6bf83d41d0940b13d8d69eb7167e, type: 3}
+  m_Name: SetMaterial
+  m_EditorClassIdentifier: 
+  isCopy: 0
+  graphPath: 
+  nodeListIndex: 3
+  node: {fileID: 7388338576310258050}
+  runParallel: 0
+  rootGraph: {fileID: 11400000}
+  graphOwner: {fileID: 11400000}
+  startNode: {fileID: 0}
+  nodeState: 0
+  inputNodes:
+  - id: 
+    guid: e3bcf876-e3f2-46c4-a50c-4dc75399bd63
+    inputNode: {fileID: -5640540760346881780}
+  outputNodes:
+  - id: 
+    guid: 
+    subGraphExitguid: 
+    outputNode: {fileID: 0}
+    endlessLoop: 0
+  nodeData:
+    title: Set Material
+    typeName: SetMaterial
+    iconTex: {fileID: 2800000, guid: 98e03e86e9e1d4d41adb83907c7edb08, type: 3}
+    nameSpace: FlowReactor.Nodes.Unity
+    category: Unity/Material
+    description: Set material to game object
+    icon: 
+    color: 
+    nodeOutputs:
+    - 
+    hideOutput: 0
+    hideInput: 0
+    size: {x: 150, y: 60}
+    showDefaultInspector: 0
+    hideCustomInspector: 0
+    hideFRVariablesInInspector: 0
+    searchKeywords: []
+    nodeType: 0
+  guid: 4c33490d-7c3a-48f4-8cd5-ef723f8c6681
+  bypass: 0
+  bypassOutput: 0
+  nodeRect:
+    serializedVersion: 2
+    x: 357.6
+    y: 370.40002
+    width: 150
+    height: 60
+  title: Set Material
+  breakpoint: 0
+  color: {r: 0.49019608, g: 0.74509805, b: 0.627451, a: 1}
+  groupColor: {r: 0, g: 0, b: 0, a: 0}
+  guiDisabled: 0
+  showDefaultInspector: 0
+  hideCustomInspector: 0
+  hideVariablesInspector: 0
+  editorSkin: {fileID: 11400000, guid: b135397cfc44afc49983c20f6ef3cd30, type: 2}
+  icon: {fileID: 2800000, guid: 98e03e86e9e1d4d41adb83907c7edb08, type: 3}
+  isMouseOver: 0
+  isOverOutput: 0
+  canDrag: 0
+  hasBeenAligned: 0
+  hasError: 0
+  showNodeVariables: 0
+  originalNodeWidth: 150
+  originalNodeHeight: 60
+  nodeVariablesFieldHeight: 0
+  highlightActive: 0
+  hiddenNodeFields: 0
+  highlightStartTime: 0
+  highlightGraphStartTime: 0
+  lastZoomCoordsOrigin: {x: 110.74286, y: 117.51431}
+  highlightTime: 0.5
+  gameObject:
+    type: 0
+    guidSerialized:
+      guid: 
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: {fileID: 0}
+  material:
+    type: 0
+    guidSerialized:
+      guid: 
+    isCopy: 0
+    graph: {fileID: 0}
+    exposedToComponent: 0
+    nodeOwner: {fileID: 0}
+    exposedNodeName: 
+    exposedName: 
+    editExposedName: 0
+    assignedBlackboard: {fileID: 0}
+    blackboardGuid: 
+    blackboardVariableGuid: 
+    useDatabox: 0
+    databoxID: 
+    tableID: 
+    entryID: 
+    valueID: 
+    overrideVariable: 0
+    _name: 
+    typeName: 
+    showError: 0
+    sceneReferenceOnly: 0
+    variableFieldRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    connectedNodes: []
+    connectedNodesData: []
+    showConnectedNodes: 0
+    _value: {fileID: 0}

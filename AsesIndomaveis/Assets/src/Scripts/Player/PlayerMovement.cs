@@ -9,6 +9,7 @@ namespace AsesIndomaveis
 		Transform m_player;
 
 		[Required("Input Handler"), SerializeField] InputHandler m_inputHandler;
+		public InputHandler InputHandler => m_inputHandler;
 
 		[SerializeField] float m_speed = 1;
 
